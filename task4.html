@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="task4.css">
+</head>
+
+<body>
+
+<header class="top-bar">
+    <div class="container header-inner">
+        <div class="logo">
+            <span class="logo-icon">🐾</span>
+            <span class="logo-text">AnimalLab</span>
+        </div>
+
+        <nav class="nav">
+            <a href="#hero">Главная</a>
+            <a href="#categories">Категории</a>
+            <a href="#popular">Популярные</a>
+            <a href="#about">О проекте</a>
+        </nav>
+
+       
+        <button class="burger" aria-label="Меню">☰</button>
+    </div>
+</header>
+
+<main>
+
+
+    <section class="hero" id="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>Мир животных<br>на одном сайте</h1>
+                <p>
+                    Узнайте больше о диких и домашних животных, их среде обитания,
+                    повадках и интересных фактах. Страница адаптируется под телефон,
+                    планшет и компьютер.
+                </p>
+                <a href="#popular" class="btn-primary">Смотреть животных</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="животные.jpeg" alt="Животные">
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="categories" id="categories">
+        <div class="container">
+            <h2>Категории животных</h2>
+
+            <div class="categories-grid">
+                <article class="category-card">
+                    <h3>Домашние</h3>
+                    <p>Кошки, собаки, хомяки и другие наши любимые питомцы.</p>
+                </article>
+
+                <article class="category-card">
+                    <h3>Дикие</h3>
+                    <p>Львы, тигры, медведи и другие хищники и травоядные.</p>
+                </article>
+
+                <article class="category-card">
+                    <h3>Морские</h3>
+                    <p>Киты, дельфины, акулы и удивительные обитатели океана.</p>
+                </article>
+
+                <article class="category-card">
+                    <h3>Птицы</h3>
+                    <p>Орлы, попугаи, совы и множество других видов птиц.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="popular" id="popular">
+        <div class="container">
+            <h2>Популярные животные</h2>
+
+            <div class="popular-grid">
+                <article class="animal-card">
+                    <img src="лев.avif" alt="Лев">
+                    <div class="animal-info">
+                        <h3>Лев</h3>
+                        <p>Царь зверей, живёт в африканской саванне и живёт прайдами.</p>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <img src="лиса.jpg" alt="Лиса">
+                    <div class="animal-info">
+                        <h3>Лиса</h3>
+                        <p>Хитрый и ловкий хищник, обитающий в лесах и полях.</p>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <img src="пингвин.jpg" alt="Пингвин">
+                    <div class="animal-info">
+                        <h3>Пингвин</h3>
+                        <p>Нелетающая птица, живущая в холодных регионах у льдов.</p>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <img src="щенок.avif" alt="Собака">
+                    <div class="animal-info">
+                        <h3>Собака</h3>
+                        <p>Верный друг человека, существует множество пород и характеров.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+ 
+    <section class="about" id="about">
+        <div class="container about-inner">
+            <div class="about-text">
+                <h2>О проекте</h2>
+                <p>
+                    Этот сайт создан как пример адаптивной верстки: при изменении ширины экрана
+                    блоки перестраиваются, чтобы информация оставалась удобной для чтения.
+                </p>
+                <p>
+                    Для адаптации использованы Flexbox, CSS Grid и медиа-запросы.
+                </p>
+            </div>
+            <div class="about-box">
+                <p>Попробуйте открыть сайт на телефоне, планшете и компьютере.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <p>© 2025 AnimalLab. Адаптивный пример для задания 4.</p>
+    </div>
+</footer>
+
+<script>
+    const burger = document.querySelector('.burger');
+    const nav = document.querySelector('.nav');
+
+    burger.addEventListener('click', function () {
+        nav.classList.toggle('nav--open');
+    });
+</script>
+
+
+
+  
+</body>
+</html>
